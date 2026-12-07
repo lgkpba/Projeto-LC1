@@ -2,5 +2,12 @@
 #include <parser.h>
 
 void parser(char *caminho){
-    printf("%s", caminho);
+    
+    FILE* fptr;
+
+    fptr = fopen(caminho, "r");
+
+    if(fptr == NULL){
+        printf("O arquivo não foi aberto!\n");
+    }
 }

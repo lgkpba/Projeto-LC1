@@ -7,5 +7,9 @@ int main(int argc, char *argv[]){
         parser(argv[1]);
     }
 
+    else {
+        printf("Insira o caminho dos arquvivos de teste!\n");
+    }
+
     return 0;
 }
