@@ -1,6 +1,6 @@
 #ifndef PARSER_H
 #define PARSER_H
 
-void parser(char *caminho);
+int parser(char *caminho);
 
 #endif

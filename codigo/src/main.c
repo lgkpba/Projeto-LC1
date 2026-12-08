@@ -1,15 +1,13 @@
 #include <stdio.h>
 #include <parser.h>
+#include <error_handler.h>
 
 int main(int argc, char *argv[]){
 
-    if (argc > 1){
-        parser(argv[1]);
-    }
-
-    else {
-        printf("Insira o caminho dos arquvivos de teste!\n");
-    }
+    // retorna um erro se não recebe o caminho dos arquivos 
+    if (argc == 1) erro("Insira o caminho dos arquvivos de teste!");
+    
+    const int parser_return = parser(argv[1]);
 
     return 0;
 }
