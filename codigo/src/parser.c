@@ -10,7 +10,8 @@ int parser(char *caminho){
     fptr = fopen(caminho, "r");
 
     if(fptr == NULL){
-        return(0);
-        printf("O arquivo não foi aberto!\n");
+        return 0;
     }
+
+    return 1;
 }
